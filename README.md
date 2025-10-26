@@ -1,6 +1,6 @@
-# Galaxy Defender Bot
+# PyAutoGUI Game Automation Framework
 
-Bot experimental para automação do jogo Galaxy Defender, desenvolvido para fins de **aprendizado e teste** da biblioteca PyAutoGUI.
+Experimento desenvolvido para fins de **aprendizado e teste** da biblioteca PyAutoGUI.
 
 > **Aviso**: Este é um projeto educacional e experimental. Use por sua própria conta e risco.
 
